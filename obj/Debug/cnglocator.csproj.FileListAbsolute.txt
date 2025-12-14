@@ -1,0 +1,9 @@
+C:\Users\Siddhi S Patil\Desktop\SIDDHI\finalyear\cnglocator\cnglocator\bin\cnglocator.dll
+C:\Users\Siddhi S Patil\Desktop\SIDDHI\finalyear\cnglocator\cnglocator\bin\cnglocator.pdb
+C:\Users\Siddhi S Patil\Desktop\SIDDHI\finalyear\cnglocator\cnglocator\obj\Debug\cnglocator.dll
+C:\Users\Siddhi S Patil\Desktop\SIDDHI\finalyear\cnglocator\cnglocator\obj\Debug\cnglocator.pdb
+G:\Work\23-24\cnglocator\cnglocator\bin\cnglocator.dll
+G:\Work\23-24\cnglocator\cnglocator\bin\cnglocator.pdb
+G:\Work\23-24\cnglocator\cnglocator\obj\Debug\cnglocator.dll
+G:\Work\23-24\cnglocator\cnglocator\obj\Debug\cnglocator.pdb
+C:\Users\Siddhi S Patil\Desktop\SIDDHI\finalyear\cnglocator\cnglocator\obj\Debug\cnglocator.csprojResolveAssemblyReference.cache

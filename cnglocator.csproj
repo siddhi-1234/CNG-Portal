@@ -1,0 +1,290 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D9B57DBC-E1F6-492F-87AC-B282A4B81F31}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>cnglocator</RootNamespace>
+    <AssemblyName>cnglocator</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <UseIISExpress>false</UseIISExpress>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="addlocation.aspx" />
+    <Content Include="add_state_city.aspx" />
+    <Content Include="adminhome.aspx" />
+    <Content Include="admin_change_password.aspx" />
+    <Content Include="admin_login.aspx" />
+    <Content Include="admin_register.aspx" />
+    <Content Include="avail.aspx" />
+    <Content Include="cng10.jpg" />
+    <Content Include="cng2.jpg" />
+    <Content Include="cng9.png" />
+    <Content Include="cngdb.mdf" />
+    <Content Include="Cnglogo.png" />
+    <Content Include="cng_gas_available_list.aspx" />
+    <Content Include="maincss.css" />
+    <Content Include="plogin.aspx" />
+    <Content Include="pregister.aspx" />
+    <Content Include="pumphome.aspx" />
+    <Content Include="pumpprofile.aspx" />
+    <Content Include="pump_change_password.aspx" />
+    <Content Include="pump_contactus.aspx" />
+    <Content Include="pump_list.aspx" />
+    <Content Include="pump_owner.aspx" />
+    <Content Include="pump_owner_login.aspx" />
+    <Content Include="pump_register.aspx" />
+    <Content Include="homepage.aspx" />
+    <Content Include="user_list.aspx" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="addlocation.aspx.cs">
+      <DependentUpon>addlocation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="addlocation.aspx.designer.cs">
+      <DependentUpon>addlocation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="add_state_city.aspx.cs">
+      <DependentUpon>add_state_city.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="add_state_city.aspx.designer.cs">
+      <DependentUpon>add_state_city.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin.Master.cs">
+      <DependentUpon>admin.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin.Master.designer.cs">
+      <DependentUpon>admin.Master</DependentUpon>
+    </Compile>
+    <Compile Include="adminhome.aspx.cs">
+      <DependentUpon>adminhome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adminhome.aspx.designer.cs">
+      <DependentUpon>adminhome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin_change_password.aspx.cs">
+      <DependentUpon>admin_change_password.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin_change_password.aspx.designer.cs">
+      <DependentUpon>admin_change_password.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin_login.aspx.cs">
+      <DependentUpon>admin_login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin_login.aspx.designer.cs">
+      <DependentUpon>admin_login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin_register.aspx.cs">
+      <DependentUpon>admin_register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin_register.aspx.designer.cs">
+      <DependentUpon>admin_register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="avail.aspx.cs">
+      <DependentUpon>avail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="avail.aspx.designer.cs">
+      <DependentUpon>avail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="cng_gas_available_list.aspx.cs">
+      <DependentUpon>cng_gas_available_list.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="cng_gas_available_list.aspx.designer.cs">
+      <DependentUpon>cng_gas_available_list.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="dboperations.cs" />
+    <Compile Include="main.Master.cs">
+      <DependentUpon>main.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="main.Master.designer.cs">
+      <DependentUpon>main.Master</DependentUpon>
+    </Compile>
+    <Compile Include="plogin.aspx.cs">
+      <DependentUpon>plogin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="plogin.aspx.designer.cs">
+      <DependentUpon>plogin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pregister.aspx.cs">
+      <DependentUpon>pregister.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pregister.aspx.designer.cs">
+      <DependentUpon>pregister.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="pump.Master.cs">
+      <DependentUpon>pump.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pump.Master.designer.cs">
+      <DependentUpon>pump.Master</DependentUpon>
+    </Compile>
+    <Compile Include="pumphome.aspx.cs">
+      <DependentUpon>pumphome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pumphome.aspx.designer.cs">
+      <DependentUpon>pumphome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pumpprofile.aspx.cs">
+      <DependentUpon>pumpprofile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pumpprofile.aspx.designer.cs">
+      <DependentUpon>pumpprofile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pump_change_password.aspx.cs">
+      <DependentUpon>pump_change_password.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pump_change_password.aspx.designer.cs">
+      <DependentUpon>pump_change_password.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pump_contactus.aspx.cs">
+      <DependentUpon>pump_contactus.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pump_contactus.aspx.designer.cs">
+      <DependentUpon>pump_contactus.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pump_list.aspx.cs">
+      <DependentUpon>pump_list.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pump_list.aspx.designer.cs">
+      <DependentUpon>pump_list.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pump_owner.aspx.cs">
+      <DependentUpon>pump_owner.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pump_owner.aspx.designer.cs">
+      <DependentUpon>pump_owner.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pump_owner_login.aspx.cs">
+      <DependentUpon>pump_owner_login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pump_owner_login.aspx.designer.cs">
+      <DependentUpon>pump_owner_login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="pump_register.aspx.cs">
+      <DependentUpon>pump_register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="pump_register.aspx.designer.cs">
+      <DependentUpon>pump_register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="homepage.aspx.cs">
+      <DependentUpon>homepage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="homepage.aspx.designer.cs">
+      <DependentUpon>homepage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="user_list.aspx.cs">
+      <DependentUpon>user_list.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="user_list.aspx.designer.cs">
+      <DependentUpon>user_list.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="pump.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="admin.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="main.Master" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>43824</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,80 @@
+﻿body {
+}
+
+
+
+
+.ownerbrandcolor
+{
+    background-color:#800000 !important;
+    font-weight:bolder;
+    }
+    
+.ownerbrandname
+{
+   color:#800000 !important;
+   
+    }
+    
+    
+.ownermenucolor
+{
+    color:#ffffff !important;
+    font-weight:bolder;
+    font-size:18px;
+    }
+    
+.ownermenucolor:hover
+{
+    color:#ffff00 !important;
+    
+    font-size:18px;
+    }
+    
+    .zoomeffect
+    {
+        transition:transform 0.5s, filter 1.5s ease-in-out;
+        transform-origin:center center;
+        filter:brightness(100%);
+    }
+    .zoomeffect:hover
+    {
+        filter:brightness(120%);
+        transform:scale(1.1);
+        background-color:#022D36 !important;
+        color:White !important;
+    }
+    
+    
+    
+    
+    
+    
+    .animate-character
+    {
+        text-transform:uppercase;
+        background-image:linear-gradient(
+        -240deg,
+        #231557 0%,
+        #44107a 29%,
+        #ff1361 67%,
+        #fff800 100%
+        );
+        background-size:auto auto;
+        background-clip: border-box;
+        background-size: 200% auto;
+        color:#fff;
+        background-clip:text;
+        text-fill-color:transparent;
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+        animation:textclip 3s linear infinite;
+    }
+    @keyframes textclip
+    {
+        to
+        {
+        background-position:200% center;
+    }
+    }
+ 
