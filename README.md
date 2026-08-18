@@ -38,7 +38,7 @@ website. The services provided by our website is free of cost.
 
 Tech Stack-
 1) Visual Studio 2010- VB.Net
-2) MySQL
+2) SQL server
 3) HTML
 4) CSS
 5) Bootstrap
