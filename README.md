@@ -12,7 +12,7 @@ assistance for users facing issues.
 5. Realtime Station Status.
 
 
-   PROJECT IDEA: 
+PROJECT IDEA: 
  As we all know how the CNG portal is important in our day-to
 day life. 
  We all travel from one place to another place, we might travel 
